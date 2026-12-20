@@ -1,0 +1,8 @@
+[package]
+name = "noc_00_03_random_walk_tends_right"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.20.1"
+rand = "0.10.5"
