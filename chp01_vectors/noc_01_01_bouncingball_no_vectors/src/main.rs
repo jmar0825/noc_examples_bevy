@@ -1,3 +1,5 @@
+// Note that while I attempted to avoid it, it is virtually impossible to not interact with vectors in some way in bevy.
+// To mimic the desired data abstraction, I created a monolithic struct to keep track of all values separately.
 use bevy::{prelude::*, window::WindowResolution};
 
 const WIDTH: u32 = 1280;
