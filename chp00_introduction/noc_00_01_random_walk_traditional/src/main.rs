@@ -41,7 +41,6 @@ fn walk(mut query: Query<&mut Transform, With<Walker>>) {
 
     match step {
         1 => walker_transform.translation.x += 1.0,
-
         2 => walker_transform.translation.x -= 1.0,
         3 => walker_transform.translation.y += 1.0,
         4 => walker_transform.translation.y -= 1.0,
