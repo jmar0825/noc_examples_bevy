@@ -3,13 +3,6 @@ use bevy::{prelude::*, window::WindowResolution};
 const WIDTH: u32 = 1280;
 const HEIGHT: u32 = 640;
 
-const WIDTHF: f32 = 1280.0;
-const HEIGHTF: f32 = 640.0;
-
-const TOP_LEFT_CORNER: Vec2 = Vec2 {
-    x: -WIDTHF / 2.0,
-    y: HEIGHTF / 2.0,
-};
 const ORIGIN: Vec2 = Vec2 { x: 0.0, y: 0.0 };
 
 fn main() {
